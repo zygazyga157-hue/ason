@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Event Horizon Pattern Observatory: Nine-Point Circle analysis, WebGL field visualization, and artifact export.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Event Horizon - Pattern Observatory</title>
+  <link rel="manifest" href="/icons/site.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
+  <link rel="shortcut icon" href="/icons/favicon.ico">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="bg-engraving"></div>
+  <div class="sigil-overlay"></div>
+
+  <main class="app-shell">
+    <section class="top-console reveal">
+      <p class="console-left">PROJECT ZYGA / LAB</p>
+      <p class="console-center">157 // PATTERN OBSERVATORY</p>
+      <div class="console-right">
+        <span id="modeBadge" class="console-badge">MODE: FIELD</span>
+        <span id="triadBadge" class="console-badge">TRIAD: -</span>
+        <span class="console-badge live"><span class="live-dot"></span>LIVE</span>
+      </div>
+    </section>
+
+    <header class="app-header reveal">
+      <div>
+        <p class="kicker">Event Horizon - Pattern Observatory</p>
+        <h1 id="themeTitle">Pattern Observatory Console</h1>
+        <p class="subtitle">Analyze the pattern. Capture the signature. Export the artifact. This workspace maps the Ancient Science of Numbers engine into synchronized field, circle, and cycle views.</p>
+      </div>
+      <article class="byline-card">
+        <p class="label">Application By</p>
+        <p id="appBy" class="value">Zyga Zyga</p>
+        <p class="mini">Scientific instrument UI for numerology-derived structural analysis and exportable artifacts.</p>
+      </article>
+    </header>
+
+    <section class="command-ribbon reveal delay-1">
+      <article class="ribbon-card">
+        <p>Circle Model</p>
+        <strong id="circleModel">-</strong>
+      </article>
+      <article class="ribbon-card">
+        <p>Dominant Nodes</p>
+        <strong id="dominantNodes">-</strong>
+      </article>
+      <article class="ribbon-card">
+        <p>Pattern State</p>
+        <strong id="patternState">-</strong>
+      </article>
+      <article class="ribbon-card">
+        <p>Last Analysis</p>
+        <strong id="generatedAt">-</strong>
+      </article>
+    </section>
+
+    <section class="mode-tabs reveal delay-1" aria-label="Visualization modes">
+      <button type="button" class="mode-tab is-active" data-mode-tab="field">Field</button>
+      <button type="button" class="mode-tab" data-mode-tab="circle">Circle</button>
+      <button type="button" class="mode-tab" data-mode-tab="timeline">Timeline</button>
+      <button type="button" class="mode-tab" data-mode-tab="artifacts">Artifacts</button>
+    </section>
+
+    <section class="layout">
+      <aside class="panel reveal delay-1">
+        <h2>Case Studies</h2>
+        <p class="panel-copy">Load a case study or run a custom analysis from your own identity inputs.</p>
+        <div id="caseList" class="case-list"></div>
+
+        <hr>
+
+        <h2>Your Input</h2>
+        <form id="customForm" class="custom-form">
+          <label>
+            Full Name
+            <input id="nameInput" name="name" type="text" placeholder="John Doe" required>
+          </label>
+          <div class="split">
+            <label>
+              Day
+              <input id="dayInput" name="day" type="number" min="1" max="31" required>
+            </label>
+            <label>
+              Month
+              <input id="monthInput" name="month" type="number" min="1" max="12">
+            </label>
+            <label>
+              Year
+              <input id="yearInput" name="year" type="number" min="1" max="9999">
+            </label>
+          </div>
+          <button type="submit">Analyze My Pattern</button>
+          <p class="microcopy">Patterns are symbolic transforms of input numbers. This visualization is informational and non-diagnostic.</p>
+        </form>
+      </aside>
+
+      <section class="viz-stack reveal delay-2">
+        <div class="viz-frame">
+          <canvas id="patternCanvas"></canvas>
+          <div class="viz-overlay">
+            <p id="subjectLine">Waiting for your analysis...</p>
+            <h3 id="patternLabel">No Pattern Loaded</h3>
+            <p id="harmonyLine">Submit your details to generate your Nine-Point Circle pattern.</p>
+          </div>
+          <div id="harmonySeal" class="harmony-seal">Circle Seal</div>
+        </div>
+
+        <div class="download-row">
+          <a id="pdfDownloadButton" class="download-btn is-disabled" href="#" aria-disabled="true">Generate Report (PDF)</a>
+          <a id="gifDownloadButton" class="download-btn is-disabled" href="#" aria-disabled="true">Capture Canvas GIF</a>
+        </div>
+        <div class="gif-quality-row">
+          <label for="gifQualitySelect">GIF Quality</label>
+          <select id="gifQualitySelect" aria-label="GIF capture quality">
+            <option value="fast">Fast</option>
+            <option value="balanced" selected>Balanced</option>
+            <option value="high">High</option>
+          </select>
+          <p id="gifQualityHint" class="gif-quality-hint">Balanced: medium upload size and render time.</p>
+        </div>
+        <div id="gifProgress" class="gif-progress is-hidden" aria-live="polite">
+          <div class="gif-progress-head">
+            <span id="gifProgressStage">Idle</span>
+            <span id="gifProgressPercent">0%</span>
+          </div>
+          <div class="gif-progress-track">
+            <div id="gifProgressFill" class="gif-progress-fill"></div>
+          </div>
+          <p id="gifProgressDetail" class="gif-progress-detail">Ready</p>
+        </div>
+
+        <div class="under-viz">
+          <article class="circle-map">
+            <h2>Nine-Point Circle</h2>
+            <canvas id="ninePointCircle" width="420" height="250" aria-label="Nine-Point Circle"></canvas>
+          </article>
+          <article class="cycle-strip">
+            <h2>Pattern Timeline</h2>
+            <div id="cycleBar" class="cycle-bar"></div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="panel reveal delay-3">
+        <h2>Analysis Outputs</h2>
+        <div class="metrics">
+          <article class="metric-card">
+            <p>Resonance Index</p>
+            <strong id="resonanceValue">-</strong>
+          </article>
+          <article class="metric-card">
+            <p>Structure Score</p>
+            <strong id="structureValue">-</strong>
+          </article>
+          <article class="metric-card">
+            <p>Living Ratio</p>
+            <strong id="livingValue">-</strong>
+          </article>
+          <article class="metric-card">
+            <p>Signal Momentum</p>
+            <strong id="momentumValue">-</strong>
+          </article>
+          <article class="metric-card">
+            <p>Harmony Group</p>
+            <strong id="harmonyGroupValue">-</strong>
+          </article>
+          <article class="metric-card">
+            <p>Dominant Nodes</p>
+            <strong id="dominantNodesDetail">-</strong>
+          </article>
+        </div>
+
+        <h2>Core Numbers</h2>
+        <div id="coreNumberCards" class="core-number-grid"></div>
+
+        <h2>Interpretation Notes</h2>
+        <ul id="recommendations" class="readout"></ul>
+      </aside>
+    </section>
+
+    <section class="status-strip reveal delay-3">
+      <article class="status-card">
+        <p>FPS</p>
+        <strong id="fpsValue">-</strong>
+      </article>
+      <article class="status-card">
+        <p>Resolution</p>
+        <strong id="resolutionValue">-</strong>
+      </article>
+      <article class="status-card">
+        <p>Seed</p>
+        <strong id="seedValue">-</strong>
+      </article>
+      <article class="status-card">
+        <p>Export</p>
+        <strong id="exportStatusValue">Idle</strong>
+      </article>
+      <article class="status-card">
+        <p>Server</p>
+        <strong id="serverStatusValue">Checking...</strong>
+      </article>
+    </section>
+  </main>
+
+  <a id="bookPdfFloatingButton" class="book-float-btn is-disabled" href="#" aria-disabled="true" target="_blank" rel="noopener">
+    Download Original Book PDF
+  </a>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

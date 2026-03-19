@@ -1,0 +1,68 @@
+
+============================================================
+NAME ANALYSIS: Andrew Jackson
+============================================================
+Name Number: 3
+
+Structure:
+  Cornerstone (First Letter): A = 1
+  Keystone (Middle Letter): J = 1
+  Capstone (Last Letter): N = 5
+  Is Perfect: Yes
+
+Harmony Group: 3 ([3, 6, 9])
+Color: Yellow
+Keynote: Mi (E)
+
+Letters: A, N, D, R, E, W, J, A, C, K, S, O, N
+
+Cycles (13 total):
+  1. A = 1
+     Characteristics: intellectuality, originality in beginnings, change
+  2. N = 5 (Living Letter)
+     Characteristics: material, jealousy, hatred
+  3. D = 4
+     Characteristics: poise, equilibrium, stability
+  4. R = 9 (Living Letter)
+     Characteristics: literary ability, intellectual pursuits
+  5. E = 5
+     Characteristics: love of humanity, mystic leanings, ease in attracting material comforts
+  6. W = 5
+     Characteristics: versatility, freedom
+  7. J = 1
+     Characteristics: leadership, independence
+  8. A = 1
+     Characteristics: intellectuality, originality in beginnings, change
+  9. C = 3
+     Characteristics: generosity, honesty, conscientiousness
+  10. K = 2
+     Characteristics: cooperation, sensitivity
+  11. S = 1 (Living Letter)
+     Characteristics: spirituality, intense spirituality, love
+  12. O = 6
+     Characteristics: system and order, completion
+  13. N = 5 (Living Letter)
+     Characteristics: material, jealousy, hatred
+
+============================================================
+BIRTH ANALYSIS
+============================================================
+Birth Date: 3/15/1767
+Birth Number: 3
+
+Harmony Group: 3 ([3, 6, 9])
+Color: Yellow
+Keynote: Mi (E)
+
+============================================================
+HARMONY ANALYSIS
+============================================================
+Name Number: 3
+Birth Number: 3
+In Harmony: Yes [HARMONIOUS]
+Both belong to Harmony Group 3
+
+Recommendations:
+  - Name and birth numbers are in harmony - favorable conditions
+  - Name structure is perfect (Cornerstone, Keystone, Capstone in harmony)
+  - Name and birth belong to the same harmony group

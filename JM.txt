@@ -1,0 +1,65 @@
+
+============================================================
+NAME ANALYSIS: James Monroe
+============================================================
+Name Number: 11
+Reduced: 2
+
+Structure:
+  Cornerstone (First Letter): J = 1
+  Keystone (Middle Letter): M = 4
+  Capstone (Last Letter): E = 5
+  Is Perfect: No
+
+Harmony Group: 2 ([2, 4, 8])
+Color: Silver
+Keynote: Mi (E)
+
+Letters: J, A, M, E, S, M, O, N, R, O, E
+
+Cycles (11 total):
+  1. J = 1
+     Characteristics: leadership, independence
+  2. A = 1
+     Characteristics: intellectuality, originality in beginnings, change
+  3. M = 4 (Living Letter)
+     Characteristics: practicality, organization
+  4. E = 5
+     Characteristics: love of humanity, mystic leanings, ease in attracting material comforts
+  5. S = 1 (Living Letter)
+     Characteristics: spirituality, intense spirituality, love
+  6. M = 4 (Living Letter)
+     Characteristics: practicality, organization
+  7. O = 6
+     Characteristics: system and order, completion
+  8. N = 5 (Living Letter)
+     Characteristics: material, jealousy, hatred
+  9. R = 9 (Living Letter)
+     Characteristics: literary ability, intellectual pursuits
+  10. O = 6
+     Characteristics: system and order, completion
+  11. E = 5
+     Characteristics: love of humanity, mystic leanings, ease in attracting material comforts
+
+============================================================
+BIRTH ANALYSIS
+============================================================
+Birth Date: 4/28/1758
+Birth Number: 8
+
+Harmony Group: 2 ([2, 4, 8])
+Color: Rose
+Keynote: Do (C)
+
+============================================================
+HARMONY ANALYSIS
+============================================================
+Name Number: 11
+Birth Number: 8
+In Harmony: Yes [HARMONIOUS]
+Both belong to Harmony Group 2
+
+Recommendations:
+  - Name and birth numbers are in harmony - favorable conditions
+  - Name structure could be improved for better harmony
+  - Name and birth belong to the same harmony group

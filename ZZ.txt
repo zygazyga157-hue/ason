@@ -1,0 +1,58 @@
+
+============================================================
+NAME ANALYSIS: Zyga Zyga
+============================================================
+Name Number: 1
+
+Structure:
+  Cornerstone (First Letter): Z = 8
+  Keystone (Middle Letter): Z = 8
+  Capstone (Last Letter): A = 1
+  Is Perfect: No
+
+Harmony Group: 1 ([1, 5, 7])
+Color: Red
+Keynote: Do (C)
+
+Letters: Z, Y, G, A, Z, Y, G, A
+
+Cycles (8 total):
+  1. Z = 8
+     Characteristics: material success, authority
+  2. Y = 7
+     Characteristics: spiritual, mystical
+  3. G = 7
+     Characteristics: intensity to power of completion, intellectuality, love for study of occult
+  4. A = 1
+     Characteristics: intellectuality, originality in beginnings, change
+  5. Z = 8
+     Characteristics: material success, authority
+  6. Y = 7
+     Characteristics: spiritual, mystical
+  7. G = 7
+     Characteristics: intensity to power of completion, intellectuality, love for study of occult
+  8. A = 1
+     Characteristics: intellectuality, originality in beginnings, change
+
+============================================================
+BIRTH ANALYSIS
+============================================================
+Birth Date: 1/2/2005
+Birth Number: 1
+
+Harmony Group: 1 ([1, 5, 7])
+Color: Red
+Keynote: Do (C)
+
+============================================================
+HARMONY ANALYSIS
+============================================================
+Name Number: 1
+Birth Number: 1
+In Harmony: Yes [HARMONIOUS]
+Both belong to Harmony Group 1
+
+Recommendations:
+  - Name and birth numbers are in harmony - favorable conditions
+  - Name structure could be improved for better harmony
+  - Name and birth belong to the same harmony group
